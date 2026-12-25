@@ -1,0 +1,82 @@
+{
+ "version": "1.5.0",
+ "dateien": [
+  {
+   "name": "model",
+   "bytes": 52258339,
+   "sha256": "11f0aec6411346c00a358b630fcedd60f7f90f72909f2634a4f3ea0f63e4bdd0",
+   "teile": [
+    {
+     "datei": "model.00.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.01.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.02.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.03.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.04.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.05.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.06.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.07.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "model.08.bin",
+     "bytes": 1926691
+    }
+   ]
+  },
+  {
+   "name": "de",
+   "bytes": 11825752,
+   "sha256": "c87b9fca97e66702785e5d491dfecbabb7eb2a72da408623528ffddac111a063",
+   "teile": [
+    {
+     "datei": "de.00.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "de.01.bin",
+     "bytes": 5534296
+    }
+   ]
+  },
+  {
+   "name": "wasm",
+   "bytes": 13234453,
+   "sha256": "5f4fbe335f43284eced06581498bda96e6fb208c7ebd857ea55c1e9ebdc97250",
+   "teile": [
+    {
+     "datei": "wasm.00.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "wasm.01.bin",
+     "bytes": 6291456
+    },
+    {
+     "datei": "wasm.02.bin",
+     "bytes": 651541
+    }
+   ]
+  }
+ ]
+}
