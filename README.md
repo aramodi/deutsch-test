@@ -1,6 +1,10 @@
 # Testseite (Stufe 0)
 
-Prüft auf dem Handy des Lernenden: Dari-Text, Audio, Aufnahme, Nutzung ohne Netz, großes Video vom Gerät, Ausspracheprüfung. Oberfläche auf Dari, Ergebnis als kurzer deutscher Text zum Teilen. Es wird nichts automatisch gesendet.
+Prüft auf dem Handy des Lernenden: Dari-Text, Audio, Aufnahme, Nutzung ohne Netz, Ausspracheprüfung. Oberfläche auf Dari, Ergebnis als kurzer deutscher Text zum Teilen. Es wird nichts automatisch gesendet.
+
+## Ablauf
+
+Startseite mit einem Knopf. Danach läuft alles allein: Satz abspielen und gleichzeitig über das Mikrofon aufnehmen, Paket laden (setzt nach Abbruch fort), Aussprache an der Musterstimme und an der Aufnahme prüfen, Offline-Speicher zählen, Gerätedaten lesen. Zum Schluss „Senden“ über das Teilen-Menü. Die früheren Einzeltests liegen unter `#einzeln`. Texte der Startseite in gesprochenem Dari.
 
 ## Starten
 
@@ -30,10 +34,8 @@ Android-15-Emulator, 1080 x 2340, Chrome 124. Rechenleistung so gebremst, dass e
 
 - 4 und 3 GB RAM: Ausspracheprüfung ohne Absturz, größter Seitenprozess etwa 490 MB. Mit der genauen Bremse bei 3 GB nach dem Stopp 10 s beim ersten Mal, danach 4 s.
 - Flugmodus und Chrome ganz geschlossen: Seite startet, Prüfung läuft.
-- Film 1,3 GB über die Android-Auswahl: Start bei Minute 12 nach 3,7 s, 12 % verlorene Bilder (Emulator rechnet Video ohne Videochip).
-- `accept="video/*"` behalten: Ohne Filter fragt Chrome nach der Kamera.
 
-Nicht nachstellbar: Samsungs eigene Oberfläche und Speicherverwaltung, Mikrofon, Hitze, Videochip, Mobilfunk.
+Nicht nachstellbar: Samsungs eigene Oberfläche und Speicherverwaltung, Mikrofon, Hitze, Mobilfunk.
 
 ## Lizenzen
 

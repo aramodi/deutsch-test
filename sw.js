@@ -1,5 +1,5 @@
 // Legt die kleine App beim ersten Besuch ab. Das große Aussprachepaket lädt app.js nur auf Wunsch.
-const HUELLE = 'huelle-6';
+const HUELLE = 'huelle-7';
 const DATEIEN = ['./', 'index.html', 'style.css', 'app.js', 'pruefer.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
   'schrift/vazirmatn.woff2', 'audio/satz.mp3', 'ziele/satz-richtig.json', 'ziele/satz-i.json',
   'paket/index.mjs', 'paket/pronunciada-module.mjs', 'paket/liste.json'];
